@@ -1,26 +1,20 @@
 {
 	"name": "flarum-lang/bosnian",
+	"description": "Bosnian Language Pack for Flarum",
 	"type": "flarum-extension",
-	"description": "Bosnian language pack for Flarum.",
-	"homepage": "https://github.com/flarum-lang/bosnian",
 	"keywords": [
-		"locale",
-		"flarum",
-		"flarum-locale",
-		"bs-locale",
-		"bosnian-locale",
-		"bosnian"
+		"flarum-locale"
 	],
+	"homepage": "https://github.com/flarum-lang/bosnian",
 	"license": "MIT",
 	"support": {
 		"issues": "https://github.com/flarum-lang/bosnian/issues",
+		"forum": "https://discuss.flarum.org/d/40176",
 		"source": "https://github.com/flarum-lang/bosnian"
 	},
 	"require": {
 		"flarum/core": "^2.0"
 	},
-	"minimum-stability": "dev",
-	"prefer-stable": true,
 	"extra": {
 		"flarum-extension": {
 			"title": "Bosnian",
@@ -33,13 +27,7 @@
 		},
 		"flarum-locale": {
 			"code": "bs",
-			"title": "Bosnian"
-		},
-		"extiverse": {
-			"discuss": ""
-		},
-		"branch-alias": {
-			"dev-master": "1.x-dev"
+			"title": "Bosanski"
 		}
 	}
 }
